@@ -1,9 +1,0 @@
-INCLUDE options/options.makejail
-
-ARG glances_tag=%%TAG1%%
-ARG glances_ajspec=gh+AppJail-makejails/glances
-
-FROM --entrypoint "${glances_ajspec}" glances:${glances_tag}
-
-SYSRC glances_enable=YES
-SERVICE glances start
