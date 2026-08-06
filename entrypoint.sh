@@ -6,7 +6,7 @@ set -e
 
 create_user
 
-chown -R noroot:noroot /app
+change_owner /app
 
 if [ "${1#-}" != "$1" ]; then
     set -- glances "$@"
