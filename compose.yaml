@@ -1,0 +1,30 @@
+services:
+  glances:
+    image: ghcr.io/appjail-makejails/glances:15.1
+    restart: unless-stopped
+    ports:
+      - 61208:61208/tcp
+    environment:
+      PGID: "1000"
+      PUID: "1000"
+      UMASK: "0022"
+x-daemonless:
+  title: Glances
+  description: Glances is an open-source system cross-platform monitoring tool. It allows real-time monitoring of various aspects of your system such as CPU, memory, disk, network usage etc. It also allows monitoring of running processes, logged in users, temperatures, voltages, fan speeds etc. It also supports container monitoring, it supports different container management systems such as Docker, LXC. The information is presented in an easy to read dashboard and can also be used for remote monitoring of systems via a web interface or command line interface. It is easy to install and use and can be customized to show only the information that you are interested in.
+  category: Monitoring
+  upstream_url: https://github.com/nicolargo/glances
+  web_url: https://nicolargo.github.io/glances
+  appjail: true
+  docs:
+    ports:
+      "61208": Web UI
+    env:
+      PGID:
+        desc: Equivalent to `PUID` but for the Process Group ID.
+        level: advanced
+      PUID:
+        desc: Process User ID for the container's main process, allowing you to match the owner of files written to mounted host volumes to your host system's user. Writable volumes are changed based on this environment variable.
+        level: advanced
+      UMASK:
+        desc: Override default umask setting.
+        level: advanced
