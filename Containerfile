@@ -15,7 +15,7 @@ LABEL org.opencontainers.image.title="Glances" \
 RUN set -xe; \
     \
     pkg update; \
-    pkg install py${PYVER}-glances py${PYVER}-bottle; \
+    pkg install py${PYVER}-glances py${PYVER}-fastapi py${PYVER}-uvicorn py${PYVER}-requests; \
     \
     if [ -z "${NO_PKGCLEAN}" ]; then \
         pkg clean -a; \
