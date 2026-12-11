@@ -4,7 +4,7 @@ Glances is an open-source system cross-platform monitoring tool. It allows real-
 
 nicolargo.github.io/glances
 
-<img src="https://camo.githubusercontent.com/145005a4164ee40ededc1a1090445a41a1e25d823547e7ecedcd5486a86931ae/68747470733a2f2f6e69636f6c6172676f2e6769746875622e696f2f676c616e6365732f7075626c69632f696d616765732f676c616e6365732e706e67" width="30%" height="auto" alt="Glances logo">
+<img src="https://nicolargo.github.io/glances/public/images/glances.png" width="30%" height="auto" alt="Glances logo">
 
 ## How to use this Makejail
 
