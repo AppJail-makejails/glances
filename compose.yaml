@@ -1,6 +1,6 @@
 services:
   glances:
-    image: ghcr.io/appjail-makejails/glances:15.1
+    image: ghcr.io/appjail-makejails/glances:15.2
     restart: unless-stopped
     ports:
       - 61208:61208/tcp
